@@ -1,0 +1,18 @@
+# Build results
+bin/
+obj/
+publish/
+publish_standalone/
+test_run/
+
+# Runtime logs & user data
+Loglar/
+*.log
+
+# IDE / OS files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
