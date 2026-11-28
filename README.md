@@ -2,6 +2,8 @@
 
 Kafe, oyun salonu ve gece vardiyalı işletmeler için geliştirilmiş masaüstü hızlı satış ve manuel gün sonu (Z raporu) kayıt uygulamasıdır. C# ve .NET 8 WPF ile yazılmıştır.
 
+> **Hızlı İndirme (Kurulumsuz Hazır Paket):** Başka bir Windows 10/11 bilgisayarda `.NET` kurulumu yapmadan doğrudan çalıştırmak için [Releases sayfasından KasaSatisLog_HazirPaket.zip dosyasını indirin](https://github.com/ze-nox-studio/kasa-satis-log/releases/latest), klasöre çıkarıp `KasaSatisLog.exe` dosyasına çift tıklayın.
+
 ## Özellikler
 
 Uygulama açıldığında menüdeki ürünler kartlar halinde listelenir ve tek tıkla satış kaydı düşülür. Çoklu siparişlerde üst bardaki `1x - 5x` çarpanları kullanılabilir; sağ üstteki anlık müşteri hesabı göstergesi günlük ciroyu etkilemeden o anki müşterinin ödeyeceği toplam tutarı hesaplar. Yanlış basılan satışlar kart üzerindeki `-1` butonuyla veya sağ paneldeki `Son İşlemi Geri Al` seçeneğiyle anında düzeltilebilir. Üst menüdeki `Ürün & Fiyatlar` penceresinden mevcut fiyatlar güncellenebilir ya da listeye yeni içecek eklenebilir.
